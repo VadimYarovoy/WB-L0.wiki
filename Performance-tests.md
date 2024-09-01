@@ -1,3 +1,9 @@
+# Command
+```
+wrk -t12 -c400 -d10s http://127.0.0.1:3000/api/orders/get/1
+```
+
+# Results
 Without cache
 ```
 Running 10s test @ http://127.0.0.1:3000/api/orders/get/1
